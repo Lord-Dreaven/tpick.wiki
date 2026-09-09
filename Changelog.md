@@ -4,7 +4,8 @@ Version 45:
     -Version History if now found in this Wiki.
 
   Cleaned up code.
-    -This (hopefully) won't have any effect on using this script. This is purely a behind the scenes change to the code.
+    -This (hopefully) won't have any effect on using this script.
+    -This is purely a behind the scenes change to the code.
 ---
 ```
 Version 44:
