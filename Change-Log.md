@@ -1,4 +1,5 @@
-```Version 44:
+```
+Version 44:
   Bug Fix:
     -Fixed issue with recent Water Lore change.
 
