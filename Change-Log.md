@@ -2,6 +2,7 @@
 Version 44:
   Bug Fix:
     -Fixed issue with recent Water Lore change.
+```
 
 Version 43:
   Bug Fix:
