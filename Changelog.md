@@ -1,4 +1,12 @@
 ```
+Version 45:
+  Removed the Version History tab.
+    -Version History if now found in this Wiki.
+
+  Cleaned up code.
+    -This (hopefully) won't have any effect on using this script. This is purely a behind the scenes change to the code.
+---
+```
 Version 44:
   Bug Fix:
     -Fixed issue with recent Water Lore change.
