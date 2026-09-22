@@ -3,6 +3,12 @@ Version 45:
   Removed the Version History tab.
     -Version History if now found in this Wiki.
 
+  While picking at the Locksmith's pool.
+    There are some ways to open a box (such as using 407 or a wedge) that automatically triggers the NPC
+    to pay you without you having to ask the NPC to check the box. Before the stats from this box
+    (payment, opened 1 box, etc) weren't being saved.
+    This issue has now been fixed and all stats from using the locksmith pool should be properly recorded.
+
   Cleaned up code.
     -This (hopefully) won't have any effect on using this script.
     -This is purely a behind the scenes change to the code.
