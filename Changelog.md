@@ -1,7 +1,7 @@
 ```
 Version 45:
   Removed the Version History tab.
-    -Version History if now found in this Wiki.
+    -Version History is now found in this Wiki.
 
   While picking at the Locksmith's pool.
     There are some ways to open a box (such as using 407 or a wedge) that automatically triggers the NPC
