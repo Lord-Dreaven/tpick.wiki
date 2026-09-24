@@ -9,6 +9,8 @@ Version 45:
     (payment, opened 1 box, etc) weren't being saved.
     This issue has now been fixed and all stats from using the locksmith pool should be properly recorded.
 
+  Added images! Everyone loves images!
+
   Cleaned up code.
     -This (hopefully) won't have any effect on using this script.
     -This is purely a behind the scenes change to the code.
