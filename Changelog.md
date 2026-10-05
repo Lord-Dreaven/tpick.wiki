@@ -1,4 +1,10 @@
 ```
+Version 46:
+  Fixed a couple of bugs introduced in the last version that happened depending on the outcome
+  of the lockpick attempt.
+```
+---
+```
 Version 45:
   Removed the Version History tab.
     -Version History is now found in this Wiki.
