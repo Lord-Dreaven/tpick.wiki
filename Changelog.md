@@ -1,4 +1,18 @@
 ```
+Version 48:
+  Fixed bug with the "Calibrate Auto" setting calibrating calipers after every box.
+
+  Fixed bug I introduced in previous version:
+    Instead of fixing "Use Vaalin When Fried" I accidentally broke the "Always Use Vaalin" setting.
+    "Always Use Vaalin" setting should be working.
+    "Use Vaalin When Fried" should now work like I described in Version 47 note.
+  
+  Fixed bug with spells and Lmastery Focus not being recast at the needed time.
+
+  Fixed bug with script hanging when finding an already disarmed Glyph trap.
+```
+---
+```
 Version 47:
   Fixed bug with script hanging when finding a Needle trap that has already been disarmed.
 
