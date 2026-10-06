@@ -4,7 +4,7 @@ Version 48:
 
   Fixed bug I introduced in previous version:
     Instead of fixing "Use Vaalin When Fried" I accidentally broke the "Always Use Vaalin" setting.
-    "Always Use Vaalin" setting should be working.
+    "Always Use Vaalin" setting should be working again.
     "Use Vaalin When Fried" should now work like I described in Version 47 note.
   
   Fixed bug with spells and Lmastery Focus not being recast at the needed time.
