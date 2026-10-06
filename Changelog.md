@@ -1,4 +1,16 @@
 ```
+Version 47:
+  Fixed bug with script hanging when finding a Needle trap that has already been disarmed.
+
+  The setting "Use Vaalin When Fried" will now always use calipers/loresinging first.
+  If a lock is too difficult even with a Vaalin lockpick then the script will handle
+  difficult boxes like usual (407/wedges/give up).
+  If the box isn't too difficult the script will always use a Vaalin lockpick.
+
+  Changed the color scheme of the windows so it is easier to read.
+```
+---
+```
 Version 46:
   Fixed a couple of bugs introduced in the last version that happened depending on the outcome
   of the lockpick attempt.
