@@ -1,4 +1,9 @@
 ```
+Version 49:
+  Fixed bug with script not properly handling a failed lockpick attempt.
+```
+---
+```
 Version 48:
   Fixed bug with the "Calibrate Auto" setting calibrating calipers after every box.
 
