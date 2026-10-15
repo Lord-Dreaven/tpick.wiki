@@ -1,4 +1,9 @@
 ```
+---
+```
+Version 50:
+  Script should stop hanging when finding traps that have already been disarmed.
+```
 Version 49:
   Fixed bug with script not properly handling a failed lockpick attempt.
 ```
