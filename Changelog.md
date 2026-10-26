@@ -1,4 +1,9 @@
 ```
+---
+```
+Version 51:
+  Fixed bug with script hanging when using gnomish bracers.
+```
 Version 50:
   Script should stop hanging when finding traps that have already been disarmed.
 ```
