@@ -1,4 +1,9 @@
 ```
+Version 52:
+  Fixed bug with script hanging when using a fossil charm.
+```
+---
+```
 Version 51:
   Fixed bug with script hanging when using gnomish bracers.
 ```
