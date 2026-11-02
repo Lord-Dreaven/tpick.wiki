@@ -1,8 +1,6 @@
 ```
 Version 53:
   Fixed bug with 407 not working properly.
-  Unfortunately for now this means the use Water Lore option to corrode the lock isn't working at the moment.
-  I will fix this in a future update.
 ```
 ---
 ```
