@@ -1,4 +1,10 @@
 ```
+Version 54:
+  I broke the SCAN feature in an earlier version if your lockpick container was a keyring.
+  This version unbreaks what I broke earlier so the SCAN feature should be working again for keyrings.
+```
+---
+```
 Version 53:
   Fixed bug with 407 not working properly.
 ```
