@@ -1,4 +1,9 @@
 ```
+Version 55:
+  Fixed bug with script hanging if a scarab trap had been disarmed with 408.
+```
+---
+```
 Version 54:
   I broke the SCAN feature in an earlier version if your lockpick container was a keyring.
   This version unbreaks what I broke earlier so the SCAN feature should be working again for keyrings.
