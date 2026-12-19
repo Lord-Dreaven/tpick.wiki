@@ -1,6 +1,9 @@
 ```
 Version 55:
   Fixed bug with script hanging if a scarab trap had been disarmed with 408.
+  Fixed a bug and potentially other bugs that could see someone else in the room
+  disarm a trap and the script mistakenly thinking you disarmed the trap so
+  the script would move onto the lockpicking phase without disarming the trap.
 ```
 ---
 ```
